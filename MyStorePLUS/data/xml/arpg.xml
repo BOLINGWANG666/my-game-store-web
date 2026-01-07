@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--file name:arpg.xml-->
+<!--Renaming of XML files.-->
+<!--Correct file name.-->
+<!--author name:Wang Fuming-->
+<!--the date the file was created:21.09.2025-->
+<!--DTD-->
+<!DOCTYPE genre [
+<!ENTITY company "MIHOYO">
+<!ENTITY platform1 "PC">
+<!ENTITY platform2 "Switch">
+<!ENTITY currency "SGD">
+<!ELEMENT genre (ARPG+ , OpenWorldActionAdventure+)>
+<!ELEMENT ARPG (game)+>
+<!ELEMENT OpenWorldActionAdventure (game)+>
+<!ELEMENT game (name , description , pricing , searchtag+ , review* , picture+ , url)>
+<!--no symbol,must show once--><!ELEMENT name (#PCDATA)>
+<!ELEMENT description (#PCDATA)>
+<!ELEMENT pricing (#PCDATA)>
+<!ELEMENT searchtag (#PCDATA)>
+<!ELEMENT review (#PCDATA)>
+<!ATTLIST review score (0 | 1 | 2 | 3 | 4 | 5) #REQUIRED>
+<!--cannot use PCDATA,PCDATA cant be used to define attributes--><!ELEMENT picture (#PCDATA)>
+<!ELEMENT url (#PCDATA)>
+]>
+<!--Each XML data file containes THREE games.XML data files MUST have the same tags and DTD as the XML template.-->
+<!--Genre page 1 containing 3 products.-->
+<genre>
+	<ARPG>
+		<game>
+			<name>Genshin Impact</name>
+			<description>An open-world ARPG published by &company;, featuring elemental combat and exploration in a vast fantasy world.</description>
+			<pricing>Free</pricing>
+			<searchtag>elemental combat</searchtag>
+			<searchtag>open-world</searchtag>
+			<review score="5">Amazing gameplay and visuals!</review>
+			<picture>gi.webp</picture>
+			<url>https://genshin.hoyoverse.com/en/</url>
+		</game>
+		
+		<game>
+			<name>Zenless Zone Zero</name>
+			<description>An urban fantasy action RPG developed by &company;, featuring stylish combat and exploration in a post-apocalyptic city.</description>
+			<pricing>Free</pricing>
+			<searchtag>urban</searchtag>
+			<searchtag>fantasy</searchtag>
+			<searchtag>cyberpunk</searchtag>
+			<review score="4">Stylish visuals and promising gameplay.</review>
+			<picture>zzz.webp</picture>
+			<url>https://zenless.hoyoverse.com/en-us/main</url>
+		</game>
+		
+		<game>
+			<name>Monster Hunter: World</name>
+			<description>An ARPG game released on &platform1; with gameplay such as hunting huge monsters and collecting items.</description>
+			<pricing>36.9 &currency;</pricing>
+			<searchtag>monster</searchtag>
+			<searchtag>crafting</searchtag>
+			<searchtag>action</searchtag>
+			<review score="5">Excellent hitting feel and sound effects.</review>
+			<picture>mhw.webp</picture>
+			<url>https://www.monsterhunter.com/world/pc/us/</url>
+		</game>
+	</ARPG>
+</genre>

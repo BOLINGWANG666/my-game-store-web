@@ -1,0 +1,229 @@
+/*file name:style.css*/
+/*Correct file name for external style sheet.*/
+/*author name:Wang Fuming*/
+/*the date the file was created:21.09.2025*/
+
+
+.container {
+    margin: 1cm;
+    padding: 20px;
+    background-color: #6699FF;/*Nice background (that does not inhibit reading the text).*/
+	margin-bottom: 30px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    border-radius: 20px;
+}
+
+.header-box, .section-box {
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 1px solid #ccc;
+    background-color: #ffffff;
+    box-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+}
+footer {
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 1px solid #ccc;
+    background-color: #ffffff;
+    box-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+
+}
+
+.game-box ,.contact-box{
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px dashed #aaa;
+    background-color: #f9f9f9;
+}
+/*Usage of <span> element and styling with CSS.*/
+span.art9{
+    color: #cc0000;
+    font-weight: bold;
+    font-style: italic;
+}
+/* Left and right side margin of at least 30px for the main content (body) of all webpages.*/
+body {
+    margin-left: 30px;
+    margin-right: 30px;
+    font-family: Arial, sans-serif;
+    color: #333; 
+	background-color: #99CCFF;
+ul {
+    list-style-type: none;
+}
+/* 3links*//*Hyperlink italicized and color change (pseudo class selectors a:link, a:visited …).*/
+nav ul {
+    list-style-type: none; 
+    padding: 0;
+    display: flex;
+    gap: 50px; 
+}
+
+nav li a {
+    text-decoration: none;
+    font-size: 18px;
+    color:blue; /* links are blue at first */
+    transition: all 0.2s ease;
+	border: 2px solid #3399ff;     
+    border-radius: 8px;             
+    padding: 6px 20px;              
+    margin: 0 10px;                 
+    display: inline-block;    
+}
+
+
+
+nav li a:visited {
+    color: purple; /* visited link becomes purple */
+}
+
+nav li a:hover {
+    color: orange; /*mouse puts on the link,it becomes orange */
+    font-size: 20px; /* link becomes bigger*/
+	background-color: #e6f0ff;    
+    border: 1px solid #99ccff;     
+    border-radius: 8px;            
+    padding: 6px 12px;
+	
+}
+
+nav li a:active {
+    color: #ff0000;
+}
+
+
+h1, h2, h3 {
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/*  class selector *//*Usage of class selector.*/
+.highlight {
+    background-color: #ffffcc;
+    padding: 10px;
+    border-left: 4px solid #ffcc00;
+    box-shadow: 2px 2px 6px rgba(0,0,0,0.1); 
+    font-style: italic; 
+}
+
+
+
+/* ID selector *//*Usage of id selector.*/
+#feature {
+    border: 2px dashed #999;
+    padding: 10px;
+    background-color: #f0f8ff;
+    box-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+    border-radius: 6px;
+}
+
+
+
+/* BOX *//*Usage of <div> element and styling with CSS.*/
+div.boxed {
+    border: 2px solid #ccc;
+    padding: 15px;
+    margin: 20px 0;
+    background-color: #ffffff;
+    box-shadow: 3px 3px 8px rgba(0,0,0,0.5);
+}
+
+/*Explicit image widths and heights.*/
+
+img {
+    width: 400px;     
+    height: auto;     
+    display: block;   
+    margin-top: 10px;
+	margin-right: auto;
+	margin-bottom: 10px;
+	margin-left: 10px;
+
+}
+/*guide*/
+.sidebar {
+    position: fixed;
+    top: 8px;
+    right: 0px;
+    width: 260px;
+	height: 775px;
+    background-color: #f0f0f0;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+.sidebar h3 {
+    margin-top: 0;
+    font-size: 18px;
+    color: #333;
+}
+
+.sidebar ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.sidebar ul li {
+    margin-bottom: 10px;
+}
+
+.sidebar ul li a {
+    text-decoration: none;
+    color: #0077cc;
+}
+
+.sidebar ul li a:hover {
+    color: orange; /*mouse puts on the link,it becomes orange */
+    font-size: 20px; /* link becomes bigger*/
+	background-color: #e6f0ff;    
+    border: 1px solid #99ccff;     
+    border-radius: 8px;            
+    padding: 6px 12px;
+	
+}
+
+.gototop {
+    position: fixed;
+    bottom: 20px;       
+    right: 70px;        
+    background-color: #0077cc;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 0 8px rgba(0,0,0,0.2);
+    transition: background-color 0.3s ease;
+    z-index: 1001;      
+}
+
+.gototop:hover {
+    background-color: #005fa3;
+	
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+a:hover {
+  font-style: italic;
+}
+
+.required::after {
+    content: " *";
+    color: red;
+    font-weight: bold;
+}
+
+
+/*Responsive layout using media queries.*/
+@media (max-width: 768px) {
+  body { margin: 10px; }
+  #feature nav ul { flex-direction: column; }
+  #feature nav a { text-align: center; padding: 12px; }
+  .content { padding: 15px; }
+  h1 { font-size: 1.8rem; }
+
+
+

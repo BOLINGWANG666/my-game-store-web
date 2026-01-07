@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--file name:xmltemplate.xml--><!--Correct file name.-->
+<!--author name:Wang Fuming-->
+<!--the date the file was created:21.09.2025-->
+
+<!--DTD-->
+<!DOCTYPE genre 
+[
+  <!ENTITY company "MIHOYO"><!--DTD: Include two entities.-->
+  <!ENTITY platform1 "PC">
+  <!ENTITY platform2 "Switch">
+  <!ENTITY currency "SGD">
+ 
+  <!ELEMENT genre (ARPG+,OpenWorldActionAdventure+)>
+  <!ELEMENT ARPG (game+)>
+  <!ELEMENT OpenWorldActionAdventure (game+)>
+  
+  <!--DTD: Name element tag with correct modifier. DTD: Description element tag with correct modifier. DTD: Pricing element tag with correct modifier. DTD: Search element tag with correct modifier. DTD: Reviews element tag with correct modifier and attribute.DTD: Picture element tag with correct modifier. DTD: URL element tag with correct modifier.  -->
+  <!ELEMENT game (name, description, pricing, searchtag*, review*, picture+, url)> <!--no symbol,must show once-->
+  
+  <!ELEMENT name (#PCDATA)><!--DTD: Name element tag with correct modifier.-->
+  <!ELEMENT description (#PCDATA)><!--DTD: Description element tag with correct modifier-->
+  <!ELEMENT pricing (#PCDATA)><!--DTD: Pricing element tag with correct modifier-->
+  <!ELEMENT searchtag (#PCDATA)><!--DTD: Search element tag with correct modifier.-->
+  <!ELEMENT review (#PCDATA)><!---->
+  <!ATTLIST review score (0|1|2|3|4|5) #REQUIRED><!--cannot use PCDATA,PCDATA cant be used to define attributes--><!--DTD: Reviews element tag with correct modifier and attribute. -->
+  <!ELEMENT picture (#PCDATA)><!--DTD: Picture element tag with correct modifier.-->
+  <!ELEMENT url (#PCDATA)><!--DTD: URL element tag with correct modifier.-->
+]>
+<!--XMLTEMPLATE-->
+<genre>
+	<ARPG>
+		<game><!--Arbitraty data in template file.-->
+			<name>Genshin Impact</name>
+			<description>An open-world ARPG published by &company;, featuring elemental combat and exploration in a vast fantasy world.</description>
+			<searchtag>elemental combat</searchtag>
+			<searchtag>open-world</searchtag>
+			<review score="5">Amazing gameplay and visuals!</review>
+			<picture>images/gi.jpg</picture>
+			<url>https://genshin.hoyoverse.com/en/</url>
+		</game>
+	</ARPG>
+	
+	<OpenWorldActionAdventure>
+		
+		<game><!--Arbitraty data in template file.-->
+			<name>The Legend of Zelda: Breath of the Wild</name>
+			<description>An open-world adventure game set in post-apocalyptic Hyrule, featuring exploration and puzzles, released on &platform2;</description>
+			<pricing>40 &currency;</pricing>
+			<searchtag>exploration</searchtag>
+			<searchtag>puzzle</searchtag>
+			<searchtag>open-world</searchtag>
+			<!--no review-->
+			<picture>images/lz.jpg</picture>
+			<url>https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Breath_of_the_Wild</url>
+		</game>
+
+	</OpenWorldActionAdventure>
+</genre>

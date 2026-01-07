@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--file name:OpenWorldActionAdventure.xml-->
+<!--Correct file name.-->
+<!--Renaming of XML files.-->
+<!--author name:Wang Fuming-->
+<!--the date the file was created:21.09.2025-->
+<!--DTD-->
+<!DOCTYPE genre [
+<!ENTITY company "MIHOYO">
+<!ENTITY platform1 "PC">
+<!ENTITY platform2 "Switch">
+<!ENTITY currency "SGD">
+<!ELEMENT genre (ARPG+ , OpenWorldActionAdventure+)>
+<!ELEMENT ARPG (game)+>
+<!ELEMENT OpenWorldActionAdventure (game)+>
+<!ELEMENT game (name , description , pricing , searchtag+ , review* , picture+ , url)>
+<!--no symbol,must show once--><!ELEMENT name (#PCDATA)>
+<!ELEMENT description (#PCDATA)>
+<!ELEMENT pricing (#PCDATA)>
+<!ELEMENT searchtag (#PCDATA)>
+<!ELEMENT review (#PCDATA)>
+<!ATTLIST review score (0 | 1 | 2 | 3 | 4 | 5) #REQUIRED>
+<!--cannot use PCDATA,PCDATA cant be used to define attributes--><!ELEMENT picture (#PCDATA)>
+<!ELEMENT url (#PCDATA)>
+]>
+<!--Each XML data file containes THREE games.XML data files MUST have the same tags and DTD as the XML template.-->
+<!--Genre page 2 containing 3 products.-->
+<genre>
+	<OpenWorldActionAdventure>
+		<game>
+			<name>The Legend of Zelda: Breath of the Wild</name>
+			<description>An open-world adventure game set in post-apocalyptic Hyrule, featuring exploration and puzzles, released on &platform2;</description>
+			<pricing>40 &currency;</pricing>
+			<searchtag>exploration</searchtag>
+			<searchtag>puzzle</searchtag>
+			<searchtag>open-world</searchtag>
+			<!--no review-->
+			<picture>lz.webp</picture>
+			<url>https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Breath_of_the_Wild</url>
+		</game>
+
+		<game>
+			<name>Grand Theft Auto V</name>
+			<description>An open-world action-adventure game set in a satirical modern-day United States, featuring a compelling crime story with three protagonists and extensive online multiplayer.</description>
+			<pricing>50 &currency;</pricing>
+			<!--no tag-->
+			<searchtag>open-world</searchtag>
+			<review score="4">Expansive world and engaging missions.</review>
+			<picture>gta5.webp</picture>
+			<url>https://www.rockstargames.com/gta-v/</url>
+		</game>
+
+		<game>
+			<name>Red Dead Redemption 2</name>
+			<description>A sprawling open-world Western epic that tells a detailed story of an outlaw gang in decline, filled with exploration, survival, and impactful choices.</description>
+			<pricing>104 &currency;</pricing>
+			<searchtag>western</searchtag>
+			<searchtag>story</searchtag>
+			<searchtag>survival</searchtag>
+			<review score="5">Emotionally powerful and beautifully crafted.</review>
+			<picture>rdr2.webp</picture>
+			<url>https://www.rockstargames.com/reddeadredemption2/</url>
+		</game>
+	  </OpenWorldActionAdventure>
+</genre>
